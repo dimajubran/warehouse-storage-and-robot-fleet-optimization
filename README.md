@@ -11,7 +11,7 @@ The three archived order sequences reproduced in **911, 867, and 914 seconds**. 
 | Storage | Five aisles, ten depths per aisle, two rack sides, one pallet per slot. All 100 slots start occupied. |
 | Travel | Four meters between aisle entrances, one-meter depth increments, a single I/O point at aisle 0, and 1 m/s robot speed. Rack side does not affect distance. |
 | Fleet | Five identical robots, each starting free at the I/O point at time zero with a full battery. |
-| Shared resources | One robot can occupy an aisle at a time. One robot can unload at the I/O point at a time. Forklift-style travel conflicts in the cross aisle are outside the model. |
+| Shared resources | One robot can occupy an aisle at a time. One robot can unload at the I/O point at a time. The model assumes free travel along the cross aisle. |
 | Handling | Five seconds to lift a pallet and ten seconds to unload. |
 | Battery | 0.5 percentage points per meter traveled plus four points per lift and unload combined. Four chargers restore 0.2 points per second. |
 | Orders | Three independent lists of 40 requests. Each run resets storage, robot states, and resource calendars. |
@@ -74,7 +74,7 @@ In Run 3, the longest task lasted 447 seconds. Robot 0 departed at 301 s, reache
 
 ![Run 3 Gantt chart showing travel, I/O waits, unloading and charging for each robot](visualizations/robot_schedule.png)
 
-The [Run 3 battery chart](visualizations/battery_cycles.png) shows recorded task-start and task-end battery levels and the modeled recharge intervals. The [scenario metrics CSV](results/scenario_metrics.csv) includes full-precision KPIs. The [technical notes](docs/model-and-validation.md) document the output fields, archive comparison, and assumptions.
+The [Run 3 battery chart](visualizations/battery_cycles.png) shows recorded task-start and task-end battery levels and the modeled recharge intervals. The [scenario metrics CSV](results/scenario_metrics.csv) includes additional KPIs. The [technical notes](docs/model-and-validation.md) document the output fields, archive comparison, and assumptions.
 
 ## Run locally
 
