@@ -1,0 +1,4 @@
+Scenario,Tasks,Makespan_s,Throughput_tasks_per_hour,Mean_task_duration_s,Max_task_duration_s,Mean_start_battery_pct,Min_end_battery_pct,IO_window_s,IO_busy_s,IO_idle_in_window_s,IO_utilization_window_pct,IO_utilization_makespan_pct,Charge_cycles,Total_robot_charging_s,Mean_charge_start_battery_pct
+orders_1,40,911.0,158.0681,54.25,174.0,66.85,5.0,858.0,400.0,458.0,46.62,43.9078,5,2205.0,11.8
+orders_2,40,867.0,166.09,49.925,85.0,69.6,12.0,842.0,400.0,442.0,47.5059,46.1361,5,2100.0,16.0
+orders_3,40,914.0,157.5492,61.875,447.0,64.475,1.0,861.0,400.0,461.0,46.4576,43.7637,5,2140.0,14.4
